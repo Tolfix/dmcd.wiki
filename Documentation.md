@@ -16,10 +16,10 @@ Documentation of all source codes.
 ## Events
 * [/src/Events/Mongodb.ts]()
 
-## Interfaces
-* [/src/Interfaces/CD.ts]()
+## [Interfaces](https://github.com/Tolfix/dmcd/wiki/Src-Interfaces)
+* [/src/Interfaces/CD.ts](https://github.com/Tolfix/dmcd/wiki/Src-Interfaces#cdts)
 * [/src/Interfaces/Config.ts]()
-* [/src/Interfaces/Docker.ts]()
+* [/src/Interfaces/Docker.ts](https://github.com/Tolfix/dmcd/wiki/Src-Interfaces#dockerts)
 * [/src/Interfaces/SetupDocker.ts]()
 * [/src/Interfaces/User.ts]()
 
