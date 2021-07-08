@@ -13,7 +13,7 @@ The docker dicretory contains everything related to docker.
 
 ## `Function` : [CreateDockerCompose(options: ICreateDockerCompose)](https://github.com/Tolfix/dmcd/blob/master/src/Docker/DockerCompose.ts#L25)
 **Paremeters**
-* `options` : Expects [`ICreateDockerCompose`]() *coming soon*.
+* `options` : Expects [`ICreateDockerCompose`](https://github.com/Tolfix/dmcd/wiki/Src-Interfaces#interface--icreatedockercompose).
 
 **Returns**: `String` <br/>
 **Description**: This functions creates a `docker-compose.yml` string which can be used to create the file.
