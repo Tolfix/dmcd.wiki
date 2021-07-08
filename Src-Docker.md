@@ -1,8 +1,6 @@
 # Docker
 The docker dicretory contains everything related to docker.
 
-# Files
-All of the files in the `Docker` folder.
 ## [DockerCompose.ts](https://github.com/Tolfix/dmcd/blob/master/src/Docker/DockerCompose.ts)
 `DockerCompose.ts` contains the following.
 
